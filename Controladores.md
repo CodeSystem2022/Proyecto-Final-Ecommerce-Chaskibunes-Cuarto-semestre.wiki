@@ -1,4 +1,4 @@
-# Aquí se encuentra los controladores que utilizamos para el funcionamiento de las rutas donde se obtiene los datos de registro de usuario, login, el usuario y el procesador de pago Stripe.
+# Aquí se encuentra los codigo de los controladores que utilizamos para el funcionamiento de las rutas donde se obtiene los datos de registro de usuario, login, el usuario y el procesador de pago Stripe.
 
 ### **getUserById.js**
 
