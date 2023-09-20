@@ -1,4 +1,4 @@
-# Aquí se encuentran la ruta del lado del servidor con la logica para que podamos cambiar el nombre, email y la contraseña desde el front.
+# Aquí se encuentra el codigo para la ruta del lado del servidor con la logica para que podamos cambiar el nombre, email y la contraseña desde el front.
 
 ### **Profile.js**
 
