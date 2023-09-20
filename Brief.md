@@ -1,4 +1,4 @@
-#Este es el brief para el ecommerce que hemos plantiado con el equipo el cual vamos a desarrollar en el transcurso del tiempo.#
+#Este es el brief para el ecommerce que hemos plantiado con el equipo el cual vamos a desarrollar en el transcurso del tiempo.
 
 Chaskibunes Apple Store.
 Chaskibunes Apple Store es una Apple reseller ubicada en el corazón de San Rafael. Nuestro compromiso es ofrecer a nuestros clientes acceso a la tecnología innovadora de Apple y brindar soluciones personalizadas que satisfagan sus necesidades digitales. Con una combinación de productos excepcionales, un equipo altamente capacitado y un enfoque centrado en el cliente, aspiramos a convertirnos en el destino preferido para todos los entusiastas de Apple en San Rafael y más allá.
