@@ -1,4 +1,4 @@
-# Aquí se encuentra la conección a la base de datos donde la exportamos y la llevamos al server.js para que se puedan almacenar los datos.
+# Aquí se encuentra el codigo para la conexión a la base de datos donde la exportamos y la llevamos al server.js para que se puedan almacenar los datos.
 
 ### **db.js**
 
