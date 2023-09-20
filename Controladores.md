@@ -1,6 +1,7 @@
 # Aquí se encuentra los controladores que utilizamos para el funcionamiento de las rutas donde se obtiene los datos de registro de usuario, login, el usuario y el procesador de pago Stripe.
 
-**getUserById.js**
+### **getUserById.js**
+
 const Usuario = require("../models/User");
 
 const getUserById = async (req, res) => {
@@ -29,7 +30,8 @@ const getUserById = async (req, res) => {
 
 module.exports = getUserById;
 
-**login.js**
+### **login.js**
+
 const bcrypt = require("bcrypt");
 const Usuario = require("../models/User");
 const jwt = require("jsonwebtoken");
@@ -77,7 +79,8 @@ const login = async (req, res) => {
 
 module.exports = login;
 
-**register.js**
+### **register.js**
+
 const bcrypt = require("bcrypt");
 const Usuario = require("../models/User.js");
 
@@ -125,7 +128,7 @@ const register = async (req, res) => {
 };
 module.exports = register;
 
-**stripe.js**
+### **stripe.js**
 const stripe = require("stripe")(process.env.STRIPE_SECRET_KEY);
 const Order = require("../models/Order");
 const userId = require("../models/User");
