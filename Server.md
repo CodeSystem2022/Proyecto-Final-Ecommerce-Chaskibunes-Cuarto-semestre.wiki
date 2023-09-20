@@ -1,4 +1,4 @@
-# Aquí se encuentra el server, que contiene las rutas para manejar el backend y ademas la conección al servidor de express
+# Aquí se encuentra el codigo del servidor, que contiene las rutas para manejar el backend y ademas la conección al servidor de express
 const express = require("express");
 const cors = require("cors");
 const db = require("./database/db");
