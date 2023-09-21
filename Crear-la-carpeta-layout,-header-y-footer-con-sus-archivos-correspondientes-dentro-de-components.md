@@ -470,3 +470,217 @@ const Cart = () => {
 
 export default Cart;
 
+### **Footer.jsx**
+import {
+  faInstagram,
+  faTwitter,
+  faYoutube,
+} from "@fortawesome/free-brands-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import "bootstrap/dist/css/bootstrap.min.css";
+import { Button, Col, Container, Nav, Row } from "react-bootstrap";
+import { Link } from "react-router-dom"; // Importamos el componente Link de react-router-dom para manejar enlaces internos
+import LogoFooter from "../../assets/Chaskibunes_apple_store.png";
+import "./FooterStyle.css";
+
+const Footer = () => {
+  // Definimos una función para manejar el clic en el enlace de Inicio en el footer
+  const handleHomeClick = () => {
+      // Hace scroll hacia arriba de la página con un efecto suave
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    // Simula un clic en el botón de la barra de navegación (navbar) para cerrar el menú si está abierto
+    document.querySelector(".navbar").click();
+  };
+  
+  return (
+    <footer className="footer">
+      <Container fluid className="container__footer">
+        <Row className="row__information-footer">
+          <Col className="box__footer logo-footer">
+            <Link to="/inicio" onClick={handleHomeClick}>
+              <img src={LogoFooter} alt="Logo" />
+            </Link>
+          </Col>
+          <Col className="box__footer">
+            <h2>Enlaces rápidos</h2>
+            <Nav.Link as={Link} to="/inicio" onClick={handleHomeClick}>
+              Inicio
+            </Nav.Link>
+            <Nav.Link as={Link} to="/sobre-nosotros" onClick={handleHomeClick}>
+              Sobre Nosotros
+            </Nav.Link>
+            <Nav.Link as={Link} to="/productos" onClick={handleHomeClick}>
+              Productos
+            </Nav.Link>
+            <Nav.Link as={Link} to="/contacto" onClick={handleHomeClick}>
+              Contacto
+            </Nav.Link>
+            <Nav.Link as={Link} to="/login" onClick={handleHomeClick}>
+              Iniciar Sesión
+            </Nav.Link>
+            <Nav.Link as={Link} to="/registro" onClick={handleHomeClick}>
+              Registrarse
+            </Nav.Link>
+          </Col>
+          <Col className="box__footer">
+            <h2>Contáctenos</h2>
+            <div className="box__contact-footer">
+              <Link to="/contacto" onClick={handleHomeClick}>
+                <Button variant="primary" size="lg" className="footer-button">
+                  Contacto
+                </Button>
+              </Link>
+            </div>
+          </Col>
+        </Row>
+        <Row className="row__copyright-footer">
+          <Col
+            xs={12}
+            md={6}
+            className="text-center text-md-start "
+          >
+            <p className="mb-0">
+              Copyright © 2023 Chaskibunes Apple Store - Todos los derechos
+              reservados.
+            </p>
+          </Col>
+          <Col xs={12} md={6} className="socialMedia text-center text-md-end">
+            <a target="_blank" href="#">
+              <FontAwesomeIcon icon={faYoutube} />
+            </a>
+            <a target="_blank" href="#">
+              <FontAwesomeIcon icon={faInstagram} />
+            </a>
+            <a target="_blank" href="#">
+              <FontAwesomeIcon icon={faTwitter} />
+            </a>
+          </Col>
+        </Row>
+      </Container>
+    </footer>
+  );
+};
+
+export default Footer;
+
+### **FooterStyle.css**
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+.footer {
+  width: 100%;
+  background-color: #343434;
+  font-family: 'Poppins', sans-serif;
+}
+.container__footer {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0px 20px;
+}
+.row__information-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.box__footer {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  text-align: center;
+}
+
+.box__footer a {
+  margin-top: 6px;
+  color: white;
+  font-size: 16px;
+  transition: all 300ms;
+  text-decoration: none;
+}
+.box__footer a:hover,
+.box__footer a:active {
+  color: black;
+}
+.box__footer a:focus{
+  color: white;
+}
+.box__footer:nth-child(1) img {
+  width: 180px;
+}
+.box__footer {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+}
+.box__footer h2 {
+  font-size: 20px;
+  font-weight: 500;
+  padding-bottom: 20px;
+  color: white;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+.box__contact-footer {
+  margin-top: 18px;
+  display: flex;
+}
+/*Copyright*/
+.row__copyright-footer {
+  padding: 20px 0px;
+  display: flex;
+  border-top: 1px solid white;
+}
+.pe-md-5{
+  display: flex;
+}
+.row__copyright-footer p {
+  font-size: 14px;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+}
+
+/*Estilos para social media al lado de copyright*/
+
+.footer .socialMedia a {
+  margin: 0px 4px;
+  color: white;
+}
+.footer .socialMedia a:hover {
+  color: gray;
+}
+
+/* Estilos para el botón */
+.box__contact-footer .footer-button {
+  font-size: 16px;
+  padding: 8px 16px;
+  margin: 0 auto;
+  display: block;
+  background-color: transparent;
+  border: none;
+  border-radius: 999px;
+  background-color: black;
+  color: white;
+  transition: background-color 0.3s, color 0.3s;
+  font-weight: 500;
+  position: relative;
+  z-index: 5;
+  font-family: 'Poppins', sans-serif;
+
+}
+
+.box__contact-footer .footer-button:hover,
+.box__contact-footer .footer-button:active {
+  background-color: rgb(85, 85, 85);
+  font-weight: 500;
+  color: black;
+  transition: all .4s ease-in-out;
+}
+
+.box__contact-footer .footer-button:focus {
+  outline: none;
+  box-shadow: none;
+}
+
